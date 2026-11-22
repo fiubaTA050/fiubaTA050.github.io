@@ -366,10 +366,18 @@ permalink: /calendario/
     <tr>
       <td>11 nov<span class="cal-modalidad cal-modalidad-virtual">Virtual</span></td>
       <td class="calendar-activity"><span class="lecture-title">Clase práctica: Caches</span>
-        <div><em>Clase virtual a cargo del Ing. Juan Manuel Pascual</em></div></td>
+        <div><em>Clase virtual a cargo del Ing. Juan Manuel Pascual</em></div>
+        <dl class="cal-activity-dl">
+          <dt class="cal-mobile-only"><i class="fas fa-file-pdf"></i> Slides:</dt>
+          <dd class="cal-mobile-only"><a href="https://jm-pascual.github.io/Systems-Design-URL-Shortener/slides/" target="_blank" rel="noopener noreferrer" class="schedule-badge">Ver <i class="fas fa-external-link-alt"></i></a></dd>
+          <dt class="cal-mobile-only"><i class="fas fa-file-video"></i> Video:</dt>
+          <dd class="cal-mobile-only"><a href="https://youtu.be/n1rsh-G2sG0" target="_blank" rel="noopener noreferrer" class="schedule-badge">Ver <i class="fas fa-external-link-alt"></i></a></dd>
+          <dt><i class="fab fa-github"></i> Repositorios:</dt>
+          <dd><a href="https://github.com/JM-Pascual/Systems-Design-URL-Shortener">Systems-Design-URL-Shortener</a></dd>
+        </dl></td>
       <td class="calendar-apuntes">—</td>
-      <td class="calendar-slides">—</td>
-      <td class="calendar-video">—</td>
+      <td class="calendar-slides"><a href="https://jm-pascual.github.io/Systems-Design-URL-Shortener/slides/" target="_blank" rel="noopener noreferrer" title="Slides (Clase práctica: Caches)" class="schedule-badge"><i class="fas fa-file-pdf fa-lg"></i></a></td>
+      <td class="calendar-video"><a href="https://youtu.be/n1rsh-G2sG0" target="_blank" rel="noopener noreferrer" title="Video (Clase práctica: Caches)" class="schedule-badge"><i class="fas fa-file-video fa-lg"></i></a></td>
     </tr>
     <tr>
       <td>13 nov<span class="cal-modalidad cal-modalidad-presencial">Presencial</span></td>
@@ -400,9 +408,15 @@ permalink: /calendario/
     <tr>
       <td>18 nov</td>
       <td class="calendar-activity"><span class="lecture-title">Clase práctica: Sagas</span>
-        <div><em>Clase a cargo de Matias Besmedrisnik, Nicolas Chaia y Gonzalo Crudo</em></div></td>
+        <div><em>Clase a cargo de Matias Besmedrisnik, Nicolas Chaia y Gonzalo Crudo</em></div>
+        <dl class="cal-activity-dl">
+          <dt class="cal-mobile-only"><i class="fas fa-file-pdf"></i> Slides:</dt>
+          <dd class="cal-mobile-only"><a href="{{ "/assets/slides/practica2.pdf" | relative_url }}" class="schedule-badge">Descargar <i class="fas fa-arrow-circle-down"></i></a></dd>
+          <dt><i class="fab fa-github"></i> Repositorios:</dt>
+          <dd><a href="https://github.com/matibesme/demo-saga-camunda">demo-saga-camunda</a></dd>
+        </dl></td>
       <td class="calendar-apuntes">—</td>
-      <td class="calendar-slides">—</td>
+      <td class="calendar-slides"><a href="{{ "/assets/slides/practica2.pdf" | relative_url }}" title="Slides (Clase práctica: Sagas)" class="schedule-badge"><i class="fas fa-file-pdf fa-lg"></i></a></td>
       <td class="calendar-video">—</td>
     </tr>
     <tr>
