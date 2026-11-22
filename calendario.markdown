@@ -425,6 +425,8 @@ permalink: /calendario/
         <dl class="cal-activity-dl">
           <dt class="cal-mobile-only"><i class="fas fa-book-open"></i> Apuntes:</dt>
           <dd class="cal-mobile-only"><a href="https://clasesdistribuidos.github.io/clase-14/" target="_blank" rel="noopener noreferrer" class="schedule-badge">Leer <i class="fas fa-external-link-alt"></i></a></dd>
+          <dt class="cal-mobile-only"><i class="fas fa-file-pdf"></i> Slides:</dt>
+          <dd class="cal-mobile-only"><a href="{{ "/assets/slides/clase14.pdf" | relative_url }}" class="schedule-badge">Descargar <i class="fas fa-arrow-circle-down"></i></a></dd>
           <dt class="cal-mobile-only"><i class="fas fa-file-video"></i> Video:</dt>
           <dd class="cal-mobile-only"><a href="https://youtu.be/2G9kXTXVXOo" target="_blank" rel="noopener noreferrer" class="schedule-badge">Ver <i class="fas fa-external-link-alt"></i></a></dd>
           <dt><i class="fas fa-scroll"></i> Paper:</dt>
@@ -433,7 +435,7 @@ permalink: /calendario/
           <dd>Capítulo 11, pp. 464–479 de <a href="#ref-kleppmann-ddia">Kleppmann (2017)</a></dd>
         </dl></td>
       <td class="calendar-apuntes"><a href="https://clasesdistribuidos.github.io/clase-14/" target="_blank" rel="noopener noreferrer" title="Apuntes (Clase 14)" class="schedule-badge"><i class="fas fa-book-open fa-lg"></i></a></td>
-      <td class="calendar-slides">—</td>
+      <td class="calendar-slides"><a href="{{ "/assets/slides/clase14.pdf" | relative_url }}" title="Slides (Clase 14)" class="schedule-badge"><i class="fas fa-file-pdf fa-lg"></i></a></td>
       <td class="calendar-video"><a href="https://youtu.be/2G9kXTXVXOo" target="_blank" rel="noopener noreferrer" title="Video (Clase 14)" class="schedule-badge"><i class="fas fa-file-video fa-lg"></i></a></td>
     </tr>
     <tr>
