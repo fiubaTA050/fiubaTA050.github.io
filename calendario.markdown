@@ -122,13 +122,15 @@ permalink: /calendario/
         <dl class="cal-activity-dl">
           <dt class="cal-mobile-only"><i class="fas fa-book-open"></i> Apuntes:</dt>
           <dd class="cal-mobile-only"><a href="https://clasesdistribuidos.github.io/clase-04/" target="_blank" rel="noopener noreferrer" class="schedule-badge">Leer <i class="fas fa-external-link-alt"></i></a></dd>
+          <dt class="cal-mobile-only"><i class="fas fa-file-pdf"></i> Slides:</dt>
+          <dd class="cal-mobile-only"><a href="{{ "/assets/slides/clase4.pdf" | relative_url }}" class="schedule-badge">Descargar <i class="fas fa-arrow-circle-down"></i></a></dd>
           <dt class="cal-mobile-only"><i class="fas fa-file-video"></i> Video:</dt>
           <dd class="cal-mobile-only"><a href="https://youtu.be/UF9RbIxnSs8" target="_blank" rel="noopener noreferrer" class="schedule-badge">Ver <i class="fas fa-external-link-alt"></i></a></dd>
           <dt><i class="fas fa-scroll"></i> Paper:</dt>
           <dd><a href="https://static.googleusercontent.com/media/research.google.com/es//archive/gfs-sosp2003.pdf">GFS - Ghemawat</a></dd>
         </dl></td>
       <td class="calendar-apuntes"><a href="https://clasesdistribuidos.github.io/clase-04/" target="_blank" rel="noopener noreferrer" title="Apuntes (Clase 4)" class="schedule-badge"><i class="fas fa-book-open fa-lg"></i></a></td>
-      <td class="calendar-slides">—</td>
+      <td class="calendar-slides"><a href="{{ "/assets/slides/clase4.pdf" | relative_url }}" title="Slides (Clase 4)" class="schedule-badge"><i class="fas fa-file-pdf fa-lg"></i></a></td>
       <td class="calendar-video"><a href="https://youtu.be/UF9RbIxnSs8" target="_blank" rel="noopener noreferrer" title="Video (Clase 4)" class="schedule-badge"><i class="fas fa-file-video fa-lg"></i></a></td>
     </tr>
     <tr class="cal-entrega">
@@ -164,6 +166,8 @@ permalink: /calendario/
         <dl class="cal-activity-dl">
           <dt class="cal-mobile-only"><i class="fas fa-book-open"></i> Apuntes:</dt>
           <dd class="cal-mobile-only"><a href="https://clasesdistribuidos.github.io/clase-05/" target="_blank" rel="noopener noreferrer" class="schedule-badge">Leer <i class="fas fa-external-link-alt"></i></a></dd>
+          <dt class="cal-mobile-only"><i class="fas fa-file-pdf"></i> Slides:</dt>
+          <dd class="cal-mobile-only"><a href="{{ "/assets/slides/clase5.pdf" | relative_url }}" class="schedule-badge">Descargar <i class="fas fa-arrow-circle-down"></i></a></dd>
           <dt class="cal-mobile-only"><i class="fas fa-file-video"></i> Video:</dt>
           <dd class="cal-mobile-only"><a href="https://youtu.be/O9aVLIrOLLs" target="_blank" rel="noopener noreferrer" class="schedule-badge">Ver <i class="fas fa-external-link-alt"></i></a></dd>
           <dt><i class="fas fa-scroll"></i> Paper:</dt>
@@ -172,7 +176,7 @@ permalink: /calendario/
           <dd><a href="{{ "/trabajos-practicos/tp2-raft/" | relative_url }}">TP2 Raft</a> — enunciado</dd>
         </dl></td>
       <td class="calendar-apuntes"><a href="https://clasesdistribuidos.github.io/clase-05/" target="_blank" rel="noopener noreferrer" title="Apuntes (Clase 5)" class="schedule-badge"><i class="fas fa-book-open fa-lg"></i></a></td>
-      <td class="calendar-slides">—</td>
+      <td class="calendar-slides"><a href="{{ "/assets/slides/clase5.pdf" | relative_url }}" title="Slides (Clase 5)" class="schedule-badge"><i class="fas fa-file-pdf fa-lg"></i></a></td>
       <td class="calendar-video"><a href="https://youtu.be/O9aVLIrOLLs" target="_blank" rel="noopener noreferrer" title="Video (Clase 5)" class="schedule-badge"><i class="fas fa-file-video fa-lg"></i></a></td>
     </tr>
     <tr>
@@ -214,6 +218,8 @@ permalink: /calendario/
         <dl class="cal-activity-dl">
           <dt class="cal-mobile-only"><i class="fas fa-book-open"></i> Apuntes:</dt>
           <dd class="cal-mobile-only"><a href="https://clasesdistribuidos.github.io/clase-07/" target="_blank" rel="noopener noreferrer" class="schedule-badge">Leer <i class="fas fa-external-link-alt"></i></a></dd>
+          <dt class="cal-mobile-only"><i class="fas fa-file-pdf"></i> Slides:</dt>
+          <dd class="cal-mobile-only"><a href="{{ "/assets/slides/clase7.pdf" | relative_url }}" class="schedule-badge">Descargar <i class="fas fa-arrow-circle-down"></i></a></dd>
           <dt class="cal-mobile-only"><i class="fas fa-file-video"></i> Video:</dt>
           <dd class="cal-mobile-only"><a href="https://youtu.be/Taiz1RYsX3Y" target="_blank" rel="noopener noreferrer" class="schedule-badge">Ver <i class="fas fa-external-link-alt"></i></a></dd>
           <dt><i class="fas fa-scroll"></i> Paper:</dt>
@@ -224,7 +230,7 @@ permalink: /calendario/
           <dd><a href="{{ "/trabajos-practicos/tp2-raft/" | relative_url }}">TP2 Raft</a> — <span class="cal-entrega">entrega 2B (domingo 4/10)</span></dd>
         </dl></td>
       <td class="calendar-apuntes"><a href="https://clasesdistribuidos.github.io/clase-07/" target="_blank" rel="noopener noreferrer" title="Apuntes (Clase 7)" class="schedule-badge"><i class="fas fa-book-open fa-lg"></i></a></td>
-      <td class="calendar-slides">—</td>
+      <td class="calendar-slides"><a href="{{ "/assets/slides/clase7.pdf" | relative_url }}" title="Slides (Clase 7)" class="schedule-badge"><i class="fas fa-file-pdf fa-lg"></i></a></td>
       <td class="calendar-video"><a href="https://youtu.be/Taiz1RYsX3Y" target="_blank" rel="noopener noreferrer" title="Video (Clase 7)" class="schedule-badge"><i class="fas fa-file-video fa-lg"></i></a></td>
     </tr>
     <tr>
@@ -233,6 +239,8 @@ permalink: /calendario/
         <dl class="cal-activity-dl">
           <dt class="cal-mobile-only"><i class="fas fa-book-open"></i> Apuntes:</dt>
           <dd class="cal-mobile-only"><a href="https://clasesdistribuidos.github.io/clase-08/" target="_blank" rel="noopener noreferrer" class="schedule-badge">Leer <i class="fas fa-external-link-alt"></i></a></dd>
+          <dt class="cal-mobile-only"><i class="fas fa-file-pdf"></i> Slides:</dt>
+          <dd class="cal-mobile-only"><a href="{{ "/assets/slides/clase8.pdf" | relative_url }}" class="schedule-badge">Descargar <i class="fas fa-arrow-circle-down"></i></a></dd>
           <dt class="cal-mobile-only"><i class="fas fa-file-video"></i> Video:</dt>
           <dd class="cal-mobile-only"><a href="https://youtu.be/pyxXqi3wC7s" target="_blank" rel="noopener noreferrer" class="schedule-badge">Ver <i class="fas fa-external-link-alt"></i></a></dd>
           <dt><i class="fas fa-scroll"></i> Paper:</dt>
@@ -246,7 +254,7 @@ permalink: /calendario/
           </dd>
         </dl></td>
       <td class="calendar-apuntes"><a href="https://clasesdistribuidos.github.io/clase-08/" target="_blank" rel="noopener noreferrer" title="Apuntes (Clase 8)" class="schedule-badge"><i class="fas fa-book-open fa-lg"></i></a></td>
-      <td class="calendar-slides">—</td>
+      <td class="calendar-slides"><a href="{{ "/assets/slides/clase8.pdf" | relative_url }}" title="Slides (Clase 8)" class="schedule-badge"><i class="fas fa-file-pdf fa-lg"></i></a></td>
       <td class="calendar-video"><a href="https://youtu.be/pyxXqi3wC7s" target="_blank" rel="noopener noreferrer" title="Video (Clase 8)" class="schedule-badge"><i class="fas fa-file-video fa-lg"></i></a></td>
     </tr>
     <tr class="cal-entrega">
@@ -266,6 +274,8 @@ permalink: /calendario/
         <dl class="cal-activity-dl">
           <dt class="cal-mobile-only"><i class="fas fa-book-open"></i> Apuntes:</dt>
           <dd class="cal-mobile-only"><a href="https://clasesdistribuidos.github.io/clase-09/" target="_blank" rel="noopener noreferrer" class="schedule-badge">Leer <i class="fas fa-external-link-alt"></i></a></dd>
+          <dt class="cal-mobile-only"><i class="fas fa-file-pdf"></i> Slides:</dt>
+          <dd class="cal-mobile-only"><a href="{{ "/assets/slides/clase9.pdf" | relative_url }}" class="schedule-badge">Descargar <i class="fas fa-arrow-circle-down"></i></a></dd>
           <dt class="cal-mobile-only"><i class="fas fa-file-video"></i> Video:</dt>
           <dd class="cal-mobile-only"><a href="https://youtu.be/9ZKUwF7gBWY" target="_blank" rel="noopener noreferrer" class="schedule-badge">Ver <i class="fas fa-external-link-alt"></i></a></dd>
           <dt><i class="fas fa-scroll"></i> Paper:</dt>
@@ -274,7 +284,7 @@ permalink: /calendario/
           <dd><a href="https://www.youtube.com/watch?v=yvBR71D0nAQ">DynamoDB deep dive</a></dd>
         </dl></td>
       <td class="calendar-apuntes"><a href="https://clasesdistribuidos.github.io/clase-09/" target="_blank" rel="noopener noreferrer" title="Apuntes (Clase 9)" class="schedule-badge"><i class="fas fa-book-open fa-lg"></i></a></td>
-      <td class="calendar-slides">—</td>
+      <td class="calendar-slides"><a href="{{ "/assets/slides/clase9.pdf" | relative_url }}" title="Slides (Clase 9)" class="schedule-badge"><i class="fas fa-file-pdf fa-lg"></i></a></td>
       <td class="calendar-video"><a href="https://youtu.be/9ZKUwF7gBWY" target="_blank" rel="noopener noreferrer" title="Video (Clase 9)" class="schedule-badge"><i class="fas fa-file-video fa-lg"></i></a></td>
     </tr>
     <tr>
@@ -295,13 +305,15 @@ permalink: /calendario/
         <dl class="cal-activity-dl">
           <dt class="cal-mobile-only"><i class="fas fa-book-open"></i> Apuntes:</dt>
           <dd class="cal-mobile-only"><a href="https://clasesdistribuidos.github.io/clase-10/" target="_blank" rel="noopener noreferrer" class="schedule-badge">Leer <i class="fas fa-external-link-alt"></i></a></dd>
+          <dt class="cal-mobile-only"><i class="fas fa-file-pdf"></i> Slides:</dt>
+          <dd class="cal-mobile-only"><a href="{{ "/assets/slides/clase10.pdf" | relative_url }}" class="schedule-badge">Descargar <i class="fas fa-arrow-circle-down"></i></a></dd>
           <dt class="cal-mobile-only"><i class="fas fa-file-video"></i> Video:</dt>
           <dd class="cal-mobile-only"><a href="https://youtu.be/motwgkEcQ3k" target="_blank" rel="noopener noreferrer" class="schedule-badge">Ver <i class="fas fa-external-link-alt"></i></a></dd>
           <dt><i class="fas fa-scroll"></i> Paper:</dt>
           <dd><a href="https://www.usenix.org/system/files/atc23-idziorek.pdf">DynamoDb - Idziorek</a></dd>
         </dl></td>
       <td class="calendar-apuntes"><a href="https://clasesdistribuidos.github.io/clase-10/" target="_blank" rel="noopener noreferrer" title="Apuntes (Clase 10)" class="schedule-badge"><i class="fas fa-book-open fa-lg"></i></a></td>
-      <td class="calendar-slides">—</td>
+      <td class="calendar-slides"><a href="{{ "/assets/slides/clase10.pdf" | relative_url }}" title="Slides (Clase 10)" class="schedule-badge"><i class="fas fa-file-pdf fa-lg"></i></a></td>
       <td class="calendar-video"><a href="https://youtu.be/motwgkEcQ3k" target="_blank" rel="noopener noreferrer" title="Video (Clase 10)" class="schedule-badge"><i class="fas fa-file-video fa-lg"></i></a></td>
     </tr>
     <tr class="cal-entrega">
@@ -328,6 +340,8 @@ permalink: /calendario/
         <dl class="cal-activity-dl">
           <dt class="cal-mobile-only"><i class="fas fa-book-open"></i> Apuntes:</dt>
           <dd class="cal-mobile-only"><a href="https://clasesdistribuidos.github.io/clase-11/" target="_blank" rel="noopener noreferrer" class="schedule-badge">Leer <i class="fas fa-external-link-alt"></i></a></dd>
+          <dt class="cal-mobile-only"><i class="fas fa-file-pdf"></i> Slides:</dt>
+          <dd class="cal-mobile-only"><a href="{{ "/assets/slides/clase11.pdf" | relative_url }}" class="schedule-badge">Descargar <i class="fas fa-arrow-circle-down"></i></a></dd>
           <dt class="cal-mobile-only"><i class="fas fa-file-video"></i> Video:</dt>
           <dd class="cal-mobile-only"><a href="https://youtu.be/6CePms3_7eg" target="_blank" rel="noopener noreferrer" class="schedule-badge">Ver <i class="fas fa-external-link-alt"></i></a></dd>
           <dt><i class="fas fa-scroll"></i> Paper:</dt>
@@ -336,7 +350,7 @@ permalink: /calendario/
           <dd><a href="{{ "/trabajos-practicos/tp3-mini-dynamodb/" | relative_url }}">TP3 Mini-DynamoDB</a> — enunciado</dd>
         </dl></td>
       <td class="calendar-apuntes"><a href="https://clasesdistribuidos.github.io/clase-11/" target="_blank" rel="noopener noreferrer" title="Apuntes (Clase 11)" class="schedule-badge"><i class="fas fa-book-open fa-lg"></i></a></td>
-      <td class="calendar-slides">—</td>
+      <td class="calendar-slides"><a href="{{ "/assets/slides/clase11.pdf" | relative_url }}" title="Slides (Clase 11)" class="schedule-badge"><i class="fas fa-file-pdf fa-lg"></i></a></td>
       <td class="calendar-video"><a href="https://youtu.be/6CePms3_7eg" target="_blank" rel="noopener noreferrer" title="Video (Clase 11)" class="schedule-badge"><i class="fas fa-file-video fa-lg"></i></a></td>
     </tr>
     <tr>
