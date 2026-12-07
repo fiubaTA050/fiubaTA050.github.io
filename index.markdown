@@ -8,11 +8,11 @@ title: Bienvenidos a Sistemas Distribuidos I
   <p class="anuncios-subtitle"><i class="fa-solid fa-graduation-cap"></i> Fechas de examen final</p>
   <p class="anuncios-texto">No se agregarán fechas especiales de examen ni se harán excepciones. Las fechas disponibles son:</p>
   <ul class="anuncios-fechas">
-    <li><span class="anuncios-fecha">Miércoles 9 de diciembre</span> <span class="anuncios-hora">· 19:00 hs</span></li>
-    <li><span class="anuncios-fecha">Viernes 18 de diciembre</span> <span class="anuncios-hora">· 19:00 hs</span></li>
-    <li><span class="anuncios-fecha">Viernes 5 de febrero</span> <span class="anuncios-hora">· 19:00 hs</span></li>
-    <li><span class="anuncios-fecha">Viernes 26 de febrero</span> <span class="anuncios-hora">· 19:00 hs</span></li>
-    <li><span class="anuncios-fecha">Viernes 5 de marzo</span> <span class="anuncios-hora">· 19:00 hs</span></li>
+    <li><span class="anuncios-fecha">Miércoles 9 de diciembre</span> <span class="anuncios-hora">· 19:00 hs</span> <span class="anuncios-aula">· Aula 310</span></li>
+    <li><span class="anuncios-fecha">Viernes 18 de diciembre</span> <span class="anuncios-hora">· 19:00 hs</span> <span class="anuncios-aula">· Aula 202</span></li>
+    <li><span class="anuncios-fecha">Viernes 5 de febrero</span> <span class="anuncios-hora">· 19:00 hs</span> <span class="anuncios-aula">· Aula 202</span></li>
+    <li><span class="anuncios-fecha">Viernes 26 de febrero</span> <span class="anuncios-hora">· 19:00 hs</span> <span class="anuncios-aula">· Aula 202</span></li>
+    <li><span class="anuncios-fecha">Viernes 5 de marzo</span> <span class="anuncios-hora">· 19:00 hs</span> <span class="anuncios-aula">· Aula 202</span></li>
   </ul>
   <p class="anuncios-texto">En todas las fechas el final será escrito y no se corregirá en el momento, sin excepción.</p>
   <p class="anuncios-subtitle"><i class="fa-solid fa-user-graduate"></i> Opción para quienes se reciben con esta materia</p>
